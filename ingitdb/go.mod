@@ -2,7 +2,7 @@ module github.com/ingitdb/ingitdb-go/ingitdb
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/dal-go/record v0.1.5
