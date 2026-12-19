@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -183,4 +183,4 @@ No Rehearse stubs are scaffolded: `specscore.yaml` in this repo declares no rehe
 None. Adding `Inherits string` to `CollectionDef` is an additive struct change; no existing database in the workspace declares `inherits:` (the `geo-ingitdb` occurrences were stripped when it was rebuilt to the current layout), so nothing breaks. This Feature stacks on ingitdb-go#15 (`integration/column-validation-stack`) and closes ingitdb-go#7.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

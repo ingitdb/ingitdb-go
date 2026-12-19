@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -888,4 +888,4 @@ Resolved on 2026-09-17 by founder decision:
 - per-record repair is kept (REQ `drifted-record-repair`), founder 2026-09-17: *"Keep it"*.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

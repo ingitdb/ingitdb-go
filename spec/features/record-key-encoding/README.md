@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -226,3 +226,6 @@ URL percent-encoding was considered. It needs the same extensions for edge dots,
 ## Open Questions
 
 - A root-level default (`.ingitdb/settings.yaml`) for `key_encoding` was not added. A collection declares it, and a mirror tool writes it into every definition it generates.
+
+---
+*This document follows the https://specscore.org/feature-specification*

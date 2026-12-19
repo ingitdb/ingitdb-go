@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -216,4 +216,4 @@ The parse outcomes and the freshness decisions are fixed by the shared vectors i
 - The shared vectors live in `ingitdb/ingitdb` (PR ingitdb/ingitdb#10); until it lands, the vendored copies are the reference.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

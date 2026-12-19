@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -111,4 +111,4 @@ No Rehearse stubs are scaffolded: `specscore.yaml` in this repo declares no rehe
 - Should the separator set be OS-specific (`os.PathSeparator` only) rather than always rejecting both `/` and `\`? Both are rejected here so a database authored on one OS cannot silently nest on another. Revisit only if a legitimate key needs a literal backslash.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

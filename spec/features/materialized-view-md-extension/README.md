@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -93,4 +93,4 @@ Builds on the built-in Markdown renderer and parameterized-view partitioning del
 - When multi-format generation lands, should a view with `formats: [md, csv]` emit both `status_new.md` and `status_new.csv`? Deferred with the multi-format work above.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
