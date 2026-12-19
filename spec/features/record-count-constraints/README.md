@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -155,4 +155,4 @@ This Feature stacks on the column-validation stack (ingitdb-go#15, branch `integ
 - When the validator learns to walk subcollection records, record-count enforcement should extend to subcollections with no schema change here (the bounds already live on every `CollectionDef`, root or sub). Tracked with the subcollection-record-walking finding.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -221,4 +221,4 @@ This Feature builds on the column-validation stack (per-record checks, strict `K
 - For a parent collection that stores all its records in one file (a `map`/`list` collection whose `record_file.name` has no `{key}`), the per-record subcollection directory is `<parent DirPath>/<parentKey>/<subId>/`. This is the documented convention but is unexercised by any current workspace database (every subcollection parent in the workspace is a `{key}`-per-file collection); it can be revisited if such a layout is ever authored.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
