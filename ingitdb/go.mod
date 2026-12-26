@@ -2,15 +2,15 @@ module github.com/ingitdb/ingitdb-go/ingitdb
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/dal-go/record v0.1.5
 	github.com/ingr-io/ingr-go v0.0.2
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/stretchr/testify v1.12.1
-	go.starlark.net v0.0.0-20261021141710-4f4267fb140d
-	golang.org/x/text v0.44.0
+	go.starlark.net v0.0.0-20261221180255-43101ead1d42
+	golang.org/x/text v0.45.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
